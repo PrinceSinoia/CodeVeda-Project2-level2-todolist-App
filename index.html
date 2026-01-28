@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+    <div class="container ">
+        <div class="todo-app">
+            <h1>To-DO App</h1>
+            <div class="stat-container">
+                <div class="details">
+                    <h3>keep it up!</h3>
+                    <div id="progress-bar">
+                        <div id="progress"></div>
+                    </div>
+                </div>
+                <div class="stat-number">
+                    <p id="numbers">0/0</p>
+                </div>
+            </div>
+            <form class="input-area">
+                <input type="text" id="task-input" placeholder="add a new task ...">
+                <button type="submit" id="add-task-btn">add</button>
+            </form>
+            <div class="todo-container">
+                <ul id="task-list">
+                </ul>
+                <img class="empty-image" src="./images/bookImg.jpg" alt="empty">
+            </div>
+
+        </div>
+    </div>
+
+
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
